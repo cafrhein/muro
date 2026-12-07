@@ -30,7 +30,7 @@
       <a href="{{ '/#modelo' | relative_url }}">El modelo</a>
       <a href="{{ '/#ruta' | relative_url }}">Ruta</a>
       <a href="{{ '/#aula' | relative_url }}">Aula</a>
-      <a href="{{ '/#bitacora' | relative_url }}">Bitácora</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
     </nav>
     <a class="nav-cta" href="{{ '/#aula' | relative_url }}">Comenzar <span>↗</span></a>
   </header>
@@ -38,7 +38,7 @@
   <footer class="site-footer">
     <div class="brand footer-brand"><span class="brand-mark">MIG</span><span class="brand-name">Modelo de Gobernanza<br>e Integración</span></div>
     <p>Conocimiento abierto para organizaciones que buscan gobernar con propósito, evidencia y continuidad.</p>
-    <div><a href="{{ '/#bitacora' | relative_url }}">Bitácora</a><span>México</span><span>2026—2028</span></div>
+    <div><a href="{{ '/blog/' | relative_url }}">Blog</a><span>México</span><span>2026—2028</span></div>
   </footer>
   <script src="{{ '/assets/js/mig-site.js' | relative_url }}"></script>
 </body>

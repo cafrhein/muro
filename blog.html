@@ -1,0 +1,18 @@
+---
+layout: default
+title: Blog
+description: Todos los artículos de la Bitácora MIG.
+permalink: /blog/
+---
+
+<section class="section journal">
+  <header class="journal-head">
+    <div>
+      <p class="eyebrow"><span></span> Bitácora MIG</p>
+      <h1>Blog</h1>
+    </div>
+    <span class="journal-count">{{ site.posts | size }} artículos</span>
+  </header>
+
+  {% include article-grid.html posts=site.posts %}
+</section>

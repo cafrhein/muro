@@ -1,0 +1,18 @@
+<div class="articles-grid">
+  {% for post in include.posts %}
+    {% assign color_index = forloop.index0 | modulo: 4 %}
+    {% case color_index %}{% when 0 %}{% assign card_color = 'coral' %}{% when 1 %}{% assign card_color = 'lime' %}{% when 2 %}{% assign card_color = 'blue' %}{% else %}{% assign card_color = 'violet' %}{% endcase %}
+    <article class="article-card {{ card_color }}">
+      <div class="article-visual">
+        <span>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        <div class="visual-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="article-body">
+        <p>{{ post.category | default: 'Análisis' }}</p>
+        <h3>{{ post.title }}</h3>
+        <p class="article-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>
+        <div><span>{{ post.date | date: "%d.%m.%Y" }} · Lectura</span><a href="{{ post.url | relative_url }}" aria-label="Abrir {{ post.title | escape }}">↗</a></div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
